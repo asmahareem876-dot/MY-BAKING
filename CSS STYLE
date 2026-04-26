@@ -1,0 +1,38 @@
+p {
+    color: #4A4A4A;
+    font-size: 18px;
+    line-height: 1.6;
+}
+#main-title {
+    color: #8B4513;
+    background-color: #FFF8DC;
+    text-align: center;
+    padding: 15px;
+}
+.cake-list {
+    background-color: #F5F5F5;
+    padding: 20px;
+    width: 300px;
+}
+h1, h2 {
+    font-family: Arial, sans-serif;
+}
+
+a:hover {
+    color: red;
+    font-weight: bold;
+}
+
+body {
+    background-color: #FFFAF0;
+}
+
+.cake-img {
+    border: 4px solid #FF69B4;
+    width: 250px;
+}
+
+.highlight {
+    color: #D2691E;
+    font-weight: bold;
+}
